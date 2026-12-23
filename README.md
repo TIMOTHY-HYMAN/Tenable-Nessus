@@ -1,4 +1,4 @@
-Resume-Ready Project Entry
+
 
 Cybersecurity & Vulnerability Management Homelab | Tenable Nessus, VirtualBox, Windows Server 2022, Windows 11
 
